@@ -5,6 +5,13 @@ window.SITE_DATA = window.SITE_DATA || {};
 
 window.SITE_DATA.software = [
   {
+    name: "VitroBERT",
+    language: "Python",
+    description:
+      "Biologically informed molecular BERT encoder pretrained on 445k ChEMBL20 in vitro assays for DILI and toxicity modeling (Hugging Face weights & datasets).",
+    url: "https://arslan-masood.github.io/VitroBERT/"
+  },
+  {
     name: "Active-learning-with-BERT",
     language: "Python",
     description:

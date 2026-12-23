@@ -60,6 +60,7 @@ window.SITE_DATA.publications = [
   {
     id: "masood2025vitrobert",
     title: "VitroBert: modeling DILI by pretraining BERT on in vitro data",
+    url: "https://arslan-masood.github.io/VitroBERT/",
     authors: [
       "Muhammad Arslan Masood",
       "Anamya Ajjolli Nagaraja",
@@ -76,12 +77,19 @@ window.SITE_DATA.publications = [
     summary:
       "Pretrains a molecular transformer on large-scale in vitro biological assay profiles to transfer biological context to low-data in vivo DILI prediction.",
     links: [
-      { label: "Paper (DOI)", url: "https://doi.org/10.1186/s13321-025-01048-7" }
+      { label: "Project Page", url: "https://arslan-masood.github.io/VitroBERT/", accent: true },
+      { label: "Paper (DOI)", url: "https://doi.org/10.1186/s13321-025-01048-7" },
+      { label: "Code", url: "https://github.com/Arslan-Masood/VitroBERT" },
+      { label: "HF Model", url: "https://huggingface.co/arslanmasood/VitroBERT-Public" },
+      { label: "HF Datasets", url: "https://huggingface.co/datasets/arslanmasood/VitroBERT-Datasets" }
     ],
     bibtex: `@article{masood2025vitrobert,
   title   = {VitroBert: modeling DILI by pretraining BERT on in vitro data},
-  author  = {Masood, Muhammad Arslan and Ajjolli Nagaraja, Anamya and Belaid, Katia and Mesens, Natalie and Ceulemans, Hugo and Kaski, Samuel and Herman, Dorota and Heinonen, Markus},
+  author  = {Masood, Muhammad Arslan and Nagaraja, Anamya Ajjolli and Belaid, Katia and Mesens, Natalie and Ceulemans, Hugo and Kaski, Samuel and Herman, Dorota and Heinonen, Markus},
   journal = {Journal of Cheminformatics},
+  volume  = {17},
+  number  = {1},
+  pages   = {119},
   year    = {2025},
   doi     = {10.1186/s13321-025-01048-7}
 }`

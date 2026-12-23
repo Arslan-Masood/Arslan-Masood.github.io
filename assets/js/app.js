@@ -269,11 +269,16 @@
           .join(", ");
 
         const linksHtml = (pub.links || [])
-          .map(
-            (l) =>
-              `<a class="pill-link" href="${escapeHtml(l.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(l.label)} ↗</a>`
-          )
+          .map((l) => {
+            const cls = l.accent ? "pill-link pill-link-accent" : "pill-link";
+            return `<a class="${cls}" href="${escapeHtml(l.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(l.label)} ↗</a>`;
+          })
           .join("");
+
+        const titleUrl = pub.url || (pub.links && pub.links.length ? pub.links[0].url : null);
+        const titleHtml = titleUrl
+          ? `<a class="pub-title-link" href="${escapeHtml(titleUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(pub.title)}</a>`
+          : escapeHtml(pub.title);
 
         const bibToggle = pub.bibtex
           ? `<button class="bibtex-toggle" type="button" data-bib-id="${escapeHtml(pub.id)}" aria-expanded="false">BibTeX</button>`
@@ -292,7 +297,7 @@
             <span class="pub-year">${escapeHtml(pub.year)}</span>
             <span class="badge badge-${escapeHtml(pub.type)}">${escapeHtml(PUB_TYPE_LABELS[pub.type] || pub.type)}</span>
           </div>
-          <h3 class="pub-title">${escapeHtml(pub.title)}</h3>
+          <h3 class="pub-title">${titleHtml}</h3>
           <p class="pub-authors">${authorsHtml}</p>
           <p class="pub-venue">${escapeHtml(pub.venue)}</p>
           ${pub.summary ? `<p class="pub-summary">${escapeHtml(pub.summary)}</p>` : ""}
