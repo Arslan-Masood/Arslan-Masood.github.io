@@ -81,7 +81,8 @@ window.SITE_DATA.publications = [
       { label: "Paper (DOI)", url: "https://doi.org/10.1186/s13321-025-01048-7" },
       { label: "Code", url: "https://github.com/Arslan-Masood/VitroBERT" },
       { label: "Model", url: "https://huggingface.co/arslanmasood/VitroBERT-Public" },
-      { label: "Data", url: "https://huggingface.co/datasets/arslanmasood/VitroBERT-Datasets" }
+      { label: "Data", url: "https://huggingface.co/datasets/arslanmasood/VitroBERT-Datasets" },
+      { label: "Demo", url: "https://huggingface.co/spaces/arslanmasood/VitroBERT-Explorer" }
     ],
     bibtex: `@article{masood2025vitrobert,
   title   = {VitroBert: modeling DILI by pretraining BERT on in vitro data},
